@@ -1,0 +1,13 @@
+name = "fantasysentry"
+pages_build_output_dir = ".vercel/output/static"
+compatibility_date = "2025-04-02"
+compatibility_flags = [ "nodejs_compat" ]
+
+[[d1_databases]]
+binding = "UPTIMEFLARE_D1"
+database_name = "fantasysentry_d1"
+database_id = "15c1693f-f1f1-42c7-b0ee-eb02046e37e7"
+
+
+
+
